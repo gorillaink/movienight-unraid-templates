@@ -11,7 +11,7 @@
   <Project>https://github.com/movienight/movienight</Project>
   <Overview>PostgreSQL database for MovieNight application.</Overview>
   <Category>Database:</Category>
-  <Icon>https://i.imgur.com/bKepNrG.png</Icon>
+  <Icon>https://raw.githubusercontent.com/gorillaink/movienight-unraid-templates/master/images/shared-bkepnrg-icon.png</Icon>
 
   <Config Name="Database Data Path" Target="/var/lib/postgresql/data" Default="" Mode="rw" Description="Path to PostgreSQL database files" Type="Path" Display="always" Required="true" Mask="false"/>
   <Config Name="PostgreSQL User" Target="POSTGRES_USER" Default="movienight" Mode="env" Description="PostgreSQL user name" Type="Variable" Display="always" Required="false" Mask="false"/>

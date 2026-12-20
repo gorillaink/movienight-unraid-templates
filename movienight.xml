@@ -14,7 +14,7 @@
   <Overview>MovieNight is the assistant for watching movies and TV series, with library preparation and data budget built-in.</Overview>
   <Category>Media:</Category>
   <WebUI>http://[IP]:[PORT:3000]</WebUI>
-  <Icon>https://i.imgur.com/bKepNrG.png</Icon>
+  <Icon>https://raw.githubusercontent.com/gorillaink/movienight-unraid-templates/master/images/shared-bkepnrg-icon.png</Icon>
 
   <Config Name="Web UI" Target="3000" Default="3000" Mode="tcp" Description="MovieNight web interface port" Type="Port" Display="always" Required="false" Mask="false"/>
 
