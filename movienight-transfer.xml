@@ -13,7 +13,7 @@
   <Project>https://github.com/movienight/movienight</Project>
   <Overview>MovieNight Transfer Engine for downloading and managing torrents.</Overview>
   <Category>Media:</Category>
-  <Icon>https://i.imgur.com/bKepNrG.png</Icon>
+  <Icon>https://raw.githubusercontent.com/gorillaink/movienight-unraid-templates/master/images/shared-bkepnrg-icon.png</Icon>
 
   <Config Name="State Path" Target="/state" Default="" Mode="rw" Description="Path to transfer engine state files (resume data)" Type="Path" Display="always" Required="true" Mask="false"/>
   <!-- BL-001 : la quarantaine est le SEUL endroit où le moteur écrit. Ni le
